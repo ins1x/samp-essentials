@@ -30,10 +30,12 @@ You can install all the necessary libraries at once, and not waste time installi
 ### Moonloader modules:
 - [aeslua](https://github.com/bighil/aeslua) - Implementation of aes in nearly pure lua (bitlib is required)
 - [arizona-events](https://github.com/wojciech941/arizona-events/tree/main) - Arizona packages and CEF interfaces API
+- [bass](https://www.un4seen.com/) - a Lua wrapper (typically via LuaJIT FFI) for the BASS audio library
 - [carbJsonConfigLua](https://github.com/Corenale/carbJsonConfigLua) -  handling JSON configuration files, with special support for FFI cdata structures.
 - [cjson](https://github.com/openresty/lua-cjson/tree/master) - Lua CJSON is a fast JSON encoding/parsing module for Lua
 - [compat](https://github.com/lunarmodules/lua-compat-5.3) - Compatibility module providing Lua-5.3-style APIs for Lua 5.2 and 5.1
 - [copas](https://github.com/lunarmodules/copas/tree/master) - Dispatcher based on coroutines that can be used by TCP/IP servers
+- [dkjson](https://dkolf.de/dkjson-lua/) - JSON Module for Lua
 - [effil](https://github.com/effil/effil) - Multithreading support for Lua
 - [EntityRender](https://github.com/xARMORx/EntityRender) - Library allows rendering entities in mimgui (peds, transport, objects).
 - [extensions-lite](https://github.com/AnWuPP/extensions-lite) - Library and add new functions to the global variables string, bit, tables.
@@ -60,6 +62,7 @@ You can install all the necessary libraries at once, and not waste time installi
 - [lustache](https://luarocks.org/modules/luarocks/lustache) - Logic-less mustache templates with Lua
 - [mimgui](https://github.com/THE-FYP/mimgui) - Dear ImGui for MoonLoader
 - [Mimgui Addons](https://www.blast.hk/threads/127255/) - collects several elements for mimgui into one common library
+- [mimgui blur](https://github.com/Northn/mimgui_blur) - blur effect for mimgui
 - [MoonAdditions](https://github.com/THE-FYP/MoonAdditions) - A bunch of useful things for MoonLoader
 - [moonloader-bind](https://luarocks.org/modules/fyp/moonloader-bind) - Events for common tasks
 - [MoonMonet](https://github.com/Northn/MoonMonet) - A library that generates Monet-style color accents
